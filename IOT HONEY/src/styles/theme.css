@@ -1,0 +1,38 @@
+:root {
+  /* Backgrounds */
+  --bg-main: #060b19;
+  --bg-panel: #080e1e;
+  --bg-card: #0c152a;
+  --bg-input: #060b19;
+
+  /* Accent Colors */
+  --cyan: #00eaff;
+  --green: #00ff9d;
+  --yellow: #ffe600;
+  --red: #ff0055;
+  --blue: #0088ff;
+  --purple: #bc00ff;
+
+  /* Functional Colors */
+  --primary: var(--cyan);
+  --success: var(--green);
+  --warning: var(--yellow);
+  --danger: var(--red);
+  --info: var(--blue);
+
+  /* Text Colors */
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --text-dark: #060b19;
+
+  /* Borders & Effects */
+  --border: rgba(0, 234, 255, 0.1);
+  --radius: 12px;
+  --glow-cyan: 0 0 20px rgba(0, 234, 255, 0.2);
+  --glow-green: 0 0 20px rgba(0, 255, 157, 0.2);
+  --glow-red: 0 0 20px rgba(255, 0, 85, 0.2);
+  --shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+
+  /* Transition */
+  --transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
